@@ -1,20 +1,22 @@
-Learning Linux
+#Learning Linux
 
 If you're new to Linux, this is a good place to start: 
 
 http://www.ee.surrey.ac.uk/Teaching/Unix/
 
-vi
+#vi
 
-So you need a text editor?
+So you need a text editor? vi is the shit. Learn it now.
 
-Compressing/Decompressing Files
+http://www.tutorialspoint.com/unix/pdf/unix-vi-editor.pdf
+
+#Compressing/Decompressing Files
 
 I can never remember the exact incantations for compressing/decompressing files, so I use this cheat sheet: 
 
 http://www.cyberciti.biz/howto/question/general/compress-file-unix-linux-cheat-sheet.php
 
-PDFtk
+#PDFtk
 
 Merge your pdfs! Rearrange them! Remove a page! You can do all of these things with PDFtk, a pdf-manipulation tool. PDFtk is the original command-line version of the tool, and you can download it here: 
 
