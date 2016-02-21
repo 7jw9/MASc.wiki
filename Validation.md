@@ -6,4 +6,5 @@ Seminal paper that showed LOOCV does not lead to confident estimate of model (pr
 
 http://www.jstor.org/stable/2290328?seq=1#page_scan_tab_contents
 
+Another perspective on LOOCV: 
 "In a famous paper, Shao (1993) showed that leave-one-out cross validation does not lead to a consistent estimate of the model. That is, if there is a true model, then LOOCV will not always find it, even with very large sample sizes. In contrast, certain kinds of leave-k-out cross-validation, where k increases with n, will be consistent. Frankly, I don’t consider this is a very important result as there is never a true model. In reality, every model is wrong, so consistency is not really an interesting property." - http://robjhyndman.com/hyndsight/crossvalidation/
