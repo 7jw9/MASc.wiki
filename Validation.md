@@ -2,7 +2,7 @@ Presentation slides from Wright State University giving an overview of various v
 
 http://research.cs.tamu.edu/prism/lectures/iss/iss_l13.pdf
 
-Seminal paper that showed LOOCV does not lead to confident estimate of model (probability of choosing model with best predictive ability does not converge to 1 as n->infinity; leave-n-out cross-validation strategy rectifies this):
+Seminal paper that showed LOOCV does not lead to confident estimate of model (probability of choosing model with best predictive ability does not converge to 1 as n->infinity; leave-k-out cross-validation strategy rectifies this):
 
 http://www.jstor.org/stable/2290328?seq=1#page_scan_tab_contents
 
